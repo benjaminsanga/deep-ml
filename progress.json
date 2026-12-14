@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:24:36.265Z",
+  "generated_at": "2026-12-14T04:12:16.604Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -355,6 +355,19 @@
       "last_pushed_at": "2026-11-28T16:24:33.826Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:329": {
+      "kind": "problem",
+      "id": "329",
+      "title": "Matrix Rank",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/329",
+      "path": "problems/0329-matrix-rank",
+      "first_solved_at": "2026-12-14T04:12:14.618Z",
+      "last_pushed_at": "2026-12-14T04:12:14.618Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
