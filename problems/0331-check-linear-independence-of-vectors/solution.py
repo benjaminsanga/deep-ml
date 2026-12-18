@@ -29,5 +29,6 @@ def is_linearly_independent(vectors: list[list[float]]) -> bool:
     if n_vectors > dimension:
         return False
 
+    # Vectors are linearly independent iff rank equals number of vectors
     rank = np.linalg.matrix_rank(A)
     return rank == n_vectors
